@@ -18,3 +18,14 @@ To start this program, create a SupportSystem object and execute the "start"
 method.
 
 Then start describing your problem by typing in the terminal window.
+
+24: HashMap is like a dictionairy or like a phone book. Its purpose is to store pairs of value
+25: compute, computeIfAbsent, computeIfPresent, ect
+26: You need to put size()
+27:
+
+
+
+
+
+
