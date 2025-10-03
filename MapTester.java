@@ -18,6 +18,7 @@ public class MapTester
     {
         phonebook = new HashMap<>();
         phonebook.put("Micheline", "234");
+        
         x = 0;
     }
     public String lookupNumber(String name)
@@ -27,8 +28,7 @@ public class MapTester
         //return phonebook.get(name);
     }
     public void put(String name, String number)
-    {
-         
+    {   
      phonebook.put(name, number);
     }
     /**
