@@ -19,7 +19,7 @@ public class InputReader
     {
         reader = new Scanner(System.in);
     }
-
+    
     /**
      * Read a line of text from standard input (the text terminal),
      * and return it as a String.
